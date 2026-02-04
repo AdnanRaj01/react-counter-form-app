@@ -1,0 +1,93 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.title {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.count {
+  font-size: 48px;
+  font-weight: bold;
+  color: #667eea;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  padding: 10px 14px;
+  margin: 5px 0;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  width: 32%;
+}
+
+.primary {
+  background: #28a745;
+}
+
+.danger {
+  background: #dc3545;
+}
+
+.secondary {
+  background: #6c757d;
+}
+
+.submit {
+  background: #667eea;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  padding: 8px;
+}
+
+.input-group .icon {
+  margin-right: 8px;
+  color: #555;
+}
+
+input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 15px;
+}
